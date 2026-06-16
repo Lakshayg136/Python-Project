@@ -21,10 +21,10 @@ An interactive sales analytics dashboard built with **Python** and **Streamlit**
 ## 🗂️ Project Structure
 
 ```
-End-to-End/
 ├── app.py              # Main Streamlit application
 ├── Superstore.csv      # Source dataset
 ├── requirements.txt    # Python dependencies
+├── .gitignore          # Git exclusion patterns
 └── README.md           # Project documentation
 ```
 
@@ -54,7 +54,7 @@ End-to-End/
 
 2. **Navigate** to the project directory:
    ```bash
-   cd End-to-End
+   cd Python-Project
    ```
 
 3. **Install dependencies:**
